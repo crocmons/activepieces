@@ -8,7 +8,6 @@ tmp
 firebase-admin-sdk.json
 dev
 cache
-.env
 
 # SDK Build
 builds
@@ -26,7 +25,6 @@ node_modules
 *.sublime-workspace
 cache
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -61,4 +59,4 @@ activepieces-engine.js
 scratch.md
 
 # environment variables
-.env
+config.bat
